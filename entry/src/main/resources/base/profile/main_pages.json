@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/Start",
+    "pages/Login",
+    "pages/Layout",
+    "pages/Find",
+    "pages/Play",
+    "pages/Profile"
+  ]
+}

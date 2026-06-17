@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Start",
+    "pages/Layout",
+    "pages/Find",
+    "pages/Play"
+  ]
+}
